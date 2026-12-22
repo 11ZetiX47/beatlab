@@ -1,0 +1,6 @@
+.scroll { overflow-x: auto; padding: 4px 0 12px; }
+.row { display: grid; grid-template-columns: 64px 36px 36px repeat(16, minmax(28px, 1fr)); gap: 5px; margin-bottom: 6px; align-items: center; }
+.row button { padding: 6px 0; }
+.row .pad { height: 44px; }
+.row .beat { border-color: var(--ink); }
+.row .now { outline: 3px solid var(--hot); }
