@@ -1,0 +1,6 @@
+[{"id":"house","name":"Клубний хаус","genre":"House","bpm":124,"tracks":{"kick":"x...x...x...x...","snare":"................","hat":"..x...x...x...x.","clap":"....x.......x...","bass":"..x...x...x...x."}},
+{"id":"hiphop","name":"Вуличний біт","genre":"Hip-hop","bpm":90,"tracks":{"kick":"x......x.x......","snare":"....x.......x...","hat":"x.x.x.x.x.x.x.x.","clap":"................","bass":"x......x.x......"}},
+{"id":"techno","name":"Нічний техно","genre":"Techno","bpm":135,"tracks":{"kick":"x...x...x...x...","snare":"................","hat":"..x...x...x...xx","clap":"....x.......x...","bass":"x.x.x.x.x.x.x.x."}},
+{"id":"rock","name":"Гаражний рок","genre":"Rock","bpm":110,"tracks":{"kick":"x.......x.x.....","snare":"....x.......x...","hat":"x.x.x.x.x.x.x.x.","clap":"................","bass":"x.......x......."}},
+{"id":"trap","name":"Треп","genre":"Hip-hop","bpm":140,"tracks":{"kick":"x.........x.....","snare":"........x.......","hat":"xxxxxxxxxxxxxxxx","clap":"........x.......","bass":"x.........x....."}},
+{"id":"disco","name":"Диско","genre":"House","bpm":116,"tracks":{"kick":"x...x...x...x...","snare":"....x.......x...","hat":"..x...x...x...x.","clap":"................","bass":"x.x.x.x.x.x.x.x."}}]
